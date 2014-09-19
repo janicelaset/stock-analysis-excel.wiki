@@ -1,1 +1,4 @@
-[Home](https://github.com/janicelaset/stock-analysis-excel/wiki)
+* [[Home]] 
+* [[Installation]]
+* [[How To Use]]
+* [[Developers]]
