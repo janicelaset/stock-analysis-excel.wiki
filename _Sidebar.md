@@ -1,1 +1,1 @@
-## Home
+[Home](https://github.com/janicelaset/stock-analysis-excel/wiki)
