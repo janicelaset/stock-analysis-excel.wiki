@@ -1,6 +1,6 @@
 * [[Home]] 
 
-* [[About]] 
+* [[About]]   
   * [[Finding Stocks|About#wiki-Finding Stocks]]
   * [[Analyzing Stocks|About#wiki-Analyzing Stocks]]
 
