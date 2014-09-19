@@ -1,4 +1,4 @@
-## Installing a New Excel Add-In
+## Installing the Excel Add-In
 1. Save the Add-In file to the desired location.
 
 2. Launch the Microsoft Excel program. 
@@ -25,7 +25,7 @@
 
 8. Press OK to complete the operation and load the Add-In.
 
-## Loading and Unloading an Existing Add-In
+## Loading and Unloading the Add-In
 1. Repeat Steps 3 to 6 above to navigate to the Add-Ins dialog box.
 
   <img src="https://raw.githubusercontent.com/janicelaset/stock-analysis-excel/master/documentation/install_images/ms_excel_add_in_added.png">
