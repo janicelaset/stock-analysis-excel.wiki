@@ -1,8 +1,8 @@
 * [[Home]] 
 
 * [[About]]   
-  * [[Finding Stocks|About#wiki-Finding-Stocks]]
-  * [[Analyzing Stocks|About#wiki-Analyzing-Stocks]]
+  * [[Finding Stocks|About#wiki-finding-stocks]]
+  * [[Analyzing Stocks|About#wiki-analyzing-stocks]]
 
 * [[Installation]]
   * [[Installing the Excel Add-In|Installation#wiki-installing-the-excel-add-in]]
