@@ -12,9 +12,6 @@ The program supports two functions:
    It acquires the financial data for a company and simplifies the stock analysis process by presenting the user with only the relevant information.
 
 ### Why use it?
-Stock analysis can be a daunting task.  Are you having problems sorting through the thousands available stocks on the market?  Is there a stock you're interested in buying but have no idea how to do a proper analysis?  This program can help. 
+Stock analysis can be a daunting task.  With access to a seemingly unlimited and sometimes contradictory amount of information about stocks, it leads to the reverse effect of preventing the investor from making a well-informed decision.
 
-### What does it do?
-**Finding Stocks**
-
-**Analyzing Stocks**
+Are you having problems sorting through the thousands of available stocks on the market?  Is there a stock you're interested in buying but have no idea how to do a proper analysis?  This program can help. 
