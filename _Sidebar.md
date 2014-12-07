@@ -12,5 +12,3 @@
   * [[Launching the Application|How To Use#wiki-launching-the-application]]
   * [[Finding Stocks|How To Use#wiki-finding-stocks]]
   * [[Stock Analysis|How To Use#wiki-stock-analysis]]
-
-* [[Developers]]
