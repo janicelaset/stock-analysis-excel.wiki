@@ -11,5 +11,5 @@
 * [[How To Use]]
   * [[Launching the Application|How To Use#wiki-launching-the-application]]
   * [[Finding Stocks|How To Use#wiki-finding-stocks]]
-  * [[Acquiring Data|How To Use#wiki-acquiring_data]]
+  * [[Acquiring Data|How To Use#wiki-acquiring-data]]
   * [[Stock Analysis|How To Use#wiki-stock-analysis]]
