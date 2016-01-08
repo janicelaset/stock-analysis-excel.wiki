@@ -14,4 +14,4 @@ The program supports two functions:
 ## Why use it?
 Stock analysis can be a daunting task.  With access to a seemingly unlimited and sometimes contradictory amount of information about stocks, it leads to the reverse effect of preventing the investor from making a well-informed decision.
 
-This program can help the user sort through the thousands of available stocks on the market and perform proper analysis. 
+This program can help the user sort through the thousands of available stocks on the market and perform simple stock analysis. 
